@@ -1,0 +1,7 @@
+name: CurseWorldEdit
+main: src/main.lua
+api: 2.0.1
+version: 1.0.0
+author: Dr1xyDev
+description: Building tools with a selection stick, paint axe and undo
+trusted: true
